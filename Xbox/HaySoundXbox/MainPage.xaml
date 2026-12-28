@@ -1,0 +1,21 @@
+<Page x:Class="HaySoundXbox.MainPage"
+ xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+ xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+ Background="#08081A">
+ <Grid>
+  <Grid.RowDefinitions>
+   <RowDefinition Height="Auto"/>
+   <RowDefinition Height="*"/>
+  </Grid.RowDefinitions>
+  <StackPanel Orientation="Horizontal" Background="#0B0B22" Padding="24,8">
+   <Button Content="◀ Voltar" FontSize="18" Margin="0,0,10,0" Click="Voltar_Click"/>
+   <Button Content="HaySound" FontSize="18" FontWeight="Bold" Margin="0,0,10,0" Click="Inicio_Click"/>
+   <Button Content="▶ Minhas playlists / Mix" FontSize="18" Click="YouTube_Click"/>
+   <TextBlock x:Name="Status" Text="  Carregando do GitHub..." FontSize="16"
+    Foreground="#B8B8D8" VerticalAlignment="Center"/>
+  </StackPanel>
+  <WebView x:Name="Navegador" Grid.Row="1"
+   NavigationCompleted="Navegador_NavigationCompleted"
+   NewWindowRequested="Navegador_NewWindowRequested"/>
+ </Grid>
+</Page>
